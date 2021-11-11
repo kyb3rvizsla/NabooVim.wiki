@@ -1,4 +1,4 @@
 ## Index
-* [Keybindings](Keybindings)
-* Plugins
-* Screenshots
+* [Keybindings](keybindings)
+* [Plugins](plugins)
+* [Screenshots](screenshots)

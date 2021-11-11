@@ -1,1 +1,4 @@
-# Welcome to the Naboo Nvim Wiki!
+## Index
+* Keybindings
+* Plugins
+* Screenshots
